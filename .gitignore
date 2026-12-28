@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# scratch / working files
+.work/
+
+# build output (published from the gh-pages branch)
+dist/
+
+# Codex run logs and messages
+codex-*.log
+codex-*.txt
+*.log
+
+# briefs / agent instructions
+BRIEF.md
+FOLLOWUP.md
+
+# reference screenshot (not a site asset)
+assets/testimonials.png
+
+# OS files
+.DS_Store
