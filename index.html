@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wizery Ltd. — Cyber Security, AI Security, and Data Leak Prevention</title>
+  <meta name="description" content="Founded in 2009, Wizery is a deep systems and security engineering house specializing in Cyber Security, AI Security, and Data Leak Prevention, Linux kernel engineering, and robotics.">
+  <link rel="icon" type="image/svg+xml" href="./media/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+  <script src="./field.js" defer></script>
+</head>
+<body id="overview">
+  <a href="#main" class="skip">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7.6-7.6L20 12l-7.6 7.6"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#overview" aria-label="Wizery home"><img src="./media/wizery-light.svg" width="155" height="39" alt="Wizery"></a>
+      <button class="menu" hidden aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#testimonials">Testimonials</a>
+      </nav>
+      <a class="pill contact-link" href="#contact">Get in touch <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <p class="label"><span class="rule"></span>Wizery Ltd. <span class="slash">/</span> Est. 2009</p>
+          <h1 id="headline">Cyber Security,<br> AI Security, <em>and</em><br> Data Leak Prevention<span>.</span></h1>
+          <p class="summary">A deep systems and security engineering house working from the Linux kernel to robotics and physical AI.</p>
+          <a class="pill primary" href="#expertise">Explore expertise <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="figure">
+          <div class="sculpture" aria-hidden="true">
+            <canvas class="filaments" width="1350" height="1239"></canvas>
+            <canvas class="flow" width="960" height="881"></canvas>
+          </div>
+          <button class="toggle circle" aria-label="Pause animation" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="play" d="M7 4 20 12 7 20Z"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="expertise" class="expertise wrap" aria-label="Expertise">
+      <article>
+        <div class="index"><img src="./media/form-01.svg" class="emblem" alt="" width="80" height="80"><span class="label"><b>01</b> Security</span></div>
+        <h2>Cyber Security, AI Security,<br> and Data Leak Prevention</h2>
+        <p>We protect sensitive data across endpoints, AI assistants, coding agents, and enterprise workflows.</p>
+        <details>
+          <summary>Technical details <span></span></summary>
+          <p>Our policy engines use content classification and data lineage to control what reaches generative AI services and local models.</p>
+          <p>On Linux, Windows, and macOS, we use low-level OS hooks and system extensions to inspect files, clipboard activity, browser interactions, and media in real time.</p>
+          <p>We build these production systems in Rust and C, working deep in OS internals.</p>
+        </details>
+      </article>
+      <article>
+        <div class="index"><img src="./media/form-02.svg" class="emblem" alt="" width="80" height="80"><span class="label"><b>02</b> Heritage</span></div>
+        <h2>Linux Kernel &amp;<br> Embedded Systems</h2>
+        <p>We authored three upstream Linux kernel subsystems for on-chip remote processors — rpmsg, remoteproc, and hwspinlock.</p>
+        <details>
+          <summary>Technical details <span></span></summary>
+          <p>These subsystems let processors exchange messages, manage remote processor lifecycles, and coordinate access to shared resources. Texas Instruments, STMicroelectronics, Xilinx, NXP, Renesas, and Nordic Semiconductor adopted rpmsg.</p>
+          <p>We’ve contributed hundreds of upstream patches. LWN.net has twice named Wizery among the most active employers contributing to the Linux kernel.</p>
+          <p>We’ve also led technical development of production embedded systems for industry leaders.</p>
+        </details>
+      </article>
+      <article>
+        <div class="index"><img src="./media/form-03.svg" class="emblem" alt="" width="80" height="80"><span class="label"><b>03</b> R&amp;D</span></div>
+        <h2>Robotics &amp;<br> Physical AI</h2>
+        <p>We build legged robots from the ground up, including <span>12-DOF</span> quadrupeds and <span>20-DOF</span> humanoids.</p>
+        <details>
+          <summary>Technical details <span></span></summary>
+          <p>Our mechanical and electrical engineering work spans parametric CAD and custom multi-layer PCBs.</p>
+          <p>We train locomotion policies with reinforcement learning in GPU-accelerated MuJoCo physics simulations. Onboard Rust software controls the robot in real time.</p>
+        </details>
+      </article>
+    </section>
+    <section id="testimonials" aria-labelledby="client-heading">
+      <div class="wrap client-grid">
+        <h2 class="label" id="client-heading"><span class="rule"></span>Client testimonials</h2>
+        <div class="stories" aria-live="polite" aria-atomic="true">
+          <figure aria-label="Testimonial 1 of 4">
+            <blockquote>"It is amazing how these guys solved a problem in some days where others were struggling with for months. They were quick, responsive and focused to the problem. From the first moment we knew they know what they are talking about. Next time we will involve Wizery right from the start- will save us a lot of time, money and bad feelings."</blockquote>
+            <figcaption>— Andreas Trabes, <span>Project Manager at Blaupunkt Embedded Systems</span></figcaption>
+          </figure>
+          <figure aria-label="Testimonial 2 of 4">
+            <blockquote>"What a pleasure to find such professionalism as we found at Wizery. At NanoLock Security, we had been working for long time on defining our internal protocols and algorithms for securing and managing connected endpoints in an embedded to cloud eco system. We hired Wizery as adviser to examine our overall solution - both in theoretical level and in hands on level. Within a very short time Wizery guys were able to catch up on our work, deeply understand it and to indicate complexed vulnerabilities and suggest improvements that will much strength the total solution. We were really amazed from this process and the way it took us forward in reaching a bullet proof secured system. All this was done in a timely manner, according to defined schedule and in a very responsive manner. A very well done job!"</blockquote>
+            <figcaption>— Eliran Modan, <span>VP Products, NanoLock Security, 2018</span></figcaption>
+          </figure>
+          <figure aria-label="Testimonial 3 of 4">
+            <blockquote>"I will never say something is impossible anymore since I've seen the light. These Wizery guys are the alchemists of the new age but the real deal! take the impossible and make it happen. They just seem to break the 'physics' laws of computer programming - they'll finish a work in a 1/10th of the time you ever thought it would take and the quality is the best you could have wished for. It's a total game changer."</blockquote>
+            <figcaption>— Oz Krakowski, <span>Business Development Manager at Texas Instruments</span></figcaption>
+          </figure>
+          <figure aria-label="Testimonial 4 of 4">
+            <blockquote>"I've had the pleasure of working with Wizery on several projects while I was working in Texas Instruments. I was deeply impressed by the level of expertise as demonstrated by each and every consultant we worked with. They have delivered in very high quality while meeting and even exceeding the dead line. Furthermore, the work of Wizery not only contributed per project, but had a wide impact on the overall solution architecture and strategy."</blockquote>
+            <figcaption>— Ohad Peled, <span>Program Manager at Texas Instruments, 2006-2014</span></figcaption>
+          </figure>
+        </div>
+        <div class="controls" hidden>
+          <button class="circle" aria-label="Previous testimonial"><svg class="left" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="circle" aria-label="Next testimonial"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span class="label" aria-hidden="true"><span class="number">01</span> / 04</span>
+        </div>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <h2 id="contact-heading" class="label"><span class="rule"></span>Get in touch</h2>
+        <a class="email" href="mailto:info@wizery.com">info@wizery.com<svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <img src="./media/mark.svg" width="36" height="36" alt="">
+    <small>© 2026 Wizery Ltd.</small>
+    <a href="#overview">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>
